@@ -12,15 +12,7 @@ const mg = mailgun.client({
   key: process.env.MAIL_GUN_API_KEY,
 });
 
-/*
-
-DB_USER=restaurantAuth
-DB_PASS=JAVtLURsugqUMHJY
-ACCESS_TOKEN_SECRET=8f867110b7dc6c1757d6ce81516d814923f2df8d2eeaae91851f65ca6da543a918874603bc8c7865647c76e2573d3d2cd6dc1f4c948e4d05422060ae16e5d9cd
-STRIP_SECRET_KEY=sk_test_51PQgfEEoY9oUlJD2YJyzXWH4vLvWswN4H1ygy245SKmHNAVTJyEfwMqzSKLIOSWCcjekeprMThuX3xlmIhq01RPw00HFpPEtaK
-MAIL_GUN_API_KEY=054be19f940d5a9a53087d2924a7cad0-51356527-f7a9d56c
-MAIL_SENDING_DOMAIN=sandbox042b97b9c25c480596580098aec45681.mailgun.org
-*/
+// Settings are read from .env. See the README for the names.
 
 const port = process.env.PORT || 5000;
 
